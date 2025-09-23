@@ -28,7 +28,7 @@ while not salario_valido:
     except ValueError:
         print("Entrada inválida para o salário. Por favor, digite um número.")
 
-# Loop para verificar o bônus
+# Loop para verificar o bônus  
 while not bonus_valido:
     try:
         bonus = float(input("Digite o valor do bônus recebido: "))
